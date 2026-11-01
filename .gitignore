@@ -5,3 +5,25 @@ edu_fineweb10B
 __pycache__/
 .DS_Store
 >>>>>>> f3bb427c4d91ae622c99d3c7dcc8042678a14f08
+
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Model checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Training outputs
+out/
+logs/
+
+# Large datasets
+edu_fineweb10B/
+
+# IDE
+.vscode/
