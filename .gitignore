@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 edu_fineweb10B
+=======
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+>>>>>>> f3bb427c4d91ae622c99d3c7dcc8042678a14f08
