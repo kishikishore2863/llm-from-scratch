@@ -1,0 +1,10 @@
+{
+  "_comment": "MiniGPT v5 on Tiny Shakespeare (1.1M chars): character tokenizer, ~10.7M params, heavy dropout + early stopping because the corpus is tiny",
+  "run": "v5_shakespeare",
+  "corpus": "shakespeare",
+  "tokenizer": "char",
+  "n_layer": 6, "n_head": 6, "n_embd": 384, "block_size": 256, "dropout": 0.2,
+  "batch_size": 64, "max_tokens": 82000000, "lr": 1e-3, "warmup_frac": 0.04, "schedule": "cosine",
+  "weight_decay": 0.1, "eval_every_tokens": 2000000, "eval_batches": 20,
+  "early_stop_patience": 6, "final_eval_max_tokens": 2000000, "sample_tokens": 400
+}

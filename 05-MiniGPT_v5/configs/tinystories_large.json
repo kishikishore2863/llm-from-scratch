@@ -1,0 +1,10 @@
+{
+  "_comment": "MiniGPT v5 final-size model on TinyStories: own BPE (4096), 8L/8H/512d (~28M params, the synopsis' 20-30M target), up to 300M tokens (~6 epochs of the 49M-token train split) with dropout + early stopping",
+  "run": "v5_tinystories_large",
+  "corpus": "tinystories",
+  "tokenizer": "bpe4096",
+  "n_layer": 8, "n_head": 8, "n_embd": 512, "block_size": 256, "dropout": 0.1,
+  "batch_size": 64, "grad_accum": 2, "max_tokens": 300000000, "lr": 6e-4, "warmup_frac": 0.02, "schedule": "cosine",
+  "weight_decay": 0.1, "eval_every_tokens": 5000000, "eval_batches": 25,
+  "early_stop_patience": 5, "final_eval_max_tokens": 2000000, "sample_tokens": 250
+}

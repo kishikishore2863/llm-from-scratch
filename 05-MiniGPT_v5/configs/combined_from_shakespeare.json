@@ -1,0 +1,12 @@
+{
+  "_comment": "Continual pre-training: start from the finished v5_shakespeare model (char, 6L/6H/384d) and teach it TinyStories without retraining Shakespeare from scratch. Same frozen char tokenizer (data/combined/char_shakespeare, '\"' mapped to \"'\"), 10% Shakespeare replay in every batch against catastrophic forgetting, peak LR 2e-4 (5x lower than the original 1e-3) with a short warmup + cosine decay. Best checkpoint = lowest average of the two validation losses; the step-0 eval is the Shakespeare-only starting point.",
+  "run": "v5_shakespeare_plus_tinystories",
+  "corpus": "combined",
+  "tokenizer": "char_shakespeare",
+  "init_from": "v5_shakespeare",
+  "mix": "shakespeare=0.10,tinystories=0.90",
+  "n_layer": 6, "n_head": 6, "n_embd": 384, "block_size": 256, "dropout": 0.1,
+  "batch_size": 64, "max_tokens": 120000000, "lr": 2e-4, "warmup_frac": 0.02, "schedule": "cosine",
+  "weight_decay": 0.1, "eval_every_tokens": 4000000, "eval_batches": 20,
+  "early_stop_patience": 6, "final_eval_max_tokens": 2000000, "sample_tokens": 400
+}

@@ -1,0 +1,38 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/kishi/actual_gpt/.venv, got /home/kishi/actual_gpt/05-MiniGPT_v5/../.venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/kishi/actual_gpt/.venv, got /home/kishi/actual_gpt/05-MiniGPT_v5/../.venv
+{"run": "v5_combined", "corpus": "combined", "tokenizer": "bpe8192", "model_type": "gpt", "n_layer": 8, "n_head": 8, "n_embd": 512, "block_size": 256, "dropout": 0.1, "bias": true, "attn_impl": "sdpa", "batch_size": 64, "grad_accum": 2, "max_tokens": 120000000, "lr": 0.0006, "min_lr_ratio": 0.1, "warmup_frac": 0.03, "schedule": "cosine", "weight_decay": 0.1, "beta2": 0.95, "grad_clip": 1.0, "eval_every_tokens": 4000000, "eval_batches": 20, "early_stop_patience": 6, "early_stop_min_delta": 0.001, "final_eval_max_tokens": 2000000, "sample_tokens": 250, "seed": 1, "mix": "shakespeare=0.05,tinystories=0.95", "dtype": "bf16", "compile": false, "log_every": 50}
+mix: shakespeare 5.0%, tinystories 95.0%
+[v5_combined] gpt 8L/8H/512d ctx 256 | 29.55M params | tokenizer bpe8192 (vocab 8192) | 3662 steps x 32,768 tok | cuda
+  eval step      0 |     0.0M tok | train~ nan | val 9.0813 (ppl 8789.27) | 0s | shakespeare 9.0876 tinystories 9.0750
+  eval step    122 |     4.0M tok | train~ 3.8697 | val 4.5877 (ppl 98.27) | 51s | shakespeare 5.5580 tinystories 3.6174
+  eval step    244 |     8.0M tok | train~ 3.0538 | val 3.9591 (ppl 52.41) | 103s | shakespeare 5.1048 tinystories 2.8135
+  eval step    366 |    12.0M tok | train~ 2.6697 | val 3.6572 (ppl 38.75) | 156s | shakespeare 4.8647 tinystories 2.4496
+  eval step    488 |    16.0M tok | train~ 2.4426 | val 3.4662 (ppl 32.01) | 209s | shakespeare 4.7019 tinystories 2.2305
+  eval step    610 |    20.0M tok | train~ 2.2886 | val 3.3444 (ppl 28.34) | 263s | shakespeare 4.6043 tinystories 2.0845
+  eval step    732 |    24.0M tok | train~ 2.1826 | val 3.2386 (ppl 25.50) | 317s | shakespeare 4.4933 tinystories 1.9839
+  eval step    854 |    28.0M tok | train~ 2.0947 | val 3.1636 (ppl 23.66) | 369s | shakespeare 4.4101 tinystories 1.9170
+  eval step    976 |    32.0M tok | train~ 2.0489 | val 3.1045 (ppl 22.30) | 420s | shakespeare 4.3530 tinystories 1.8560
+  eval step   1098 |    36.0M tok | train~ 1.9902 | val 3.0561 (ppl 21.24) | 471s | shakespeare 4.3032 tinystories 1.8089
+  eval step   1220 |    40.0M tok | train~ 1.9422 | val 3.0269 (ppl 20.63) | 523s | shakespeare 4.2778 tinystories 1.7759
+  eval step   1342 |    44.0M tok | train~ 1.8983 | val 2.9915 (ppl 19.92) | 574s | shakespeare 4.2426 tinystories 1.7404
+  eval step   1464 |    48.0M tok | train~ 1.8650 | val 2.9710 (ppl 19.51) | 626s | shakespeare 4.2296 tinystories 1.7124
+  eval step   1586 |    52.0M tok | train~ 1.8415 | val 2.9391 (ppl 18.90) | 677s | shakespeare 4.1918 tinystories 1.6864
+  eval step   1708 |    56.0M tok | train~ 1.8238 | val 2.9256 (ppl 18.64) | 729s | shakespeare 4.1856 tinystories 1.6655
+  eval step   1830 |    60.0M tok | train~ 1.7975 | val 2.9042 (ppl 18.25) | 780s | shakespeare 4.1619 tinystories 1.6464
+  eval step   1952 |    64.0M tok | train~ 1.7693 | val 2.8848 (ppl 17.90) | 832s | shakespeare 4.1403 tinystories 1.6292
+  eval step   2074 |    68.0M tok | train~ 1.7575 | val 2.8631 (ppl 17.52) | 883s | shakespeare 4.1172 tinystories 1.6090
+  eval step   2196 |    72.0M tok | train~ 1.7464 | val 2.8551 (ppl 17.38) | 934s | shakespeare 4.1157 tinystories 1.5945
+  eval step   2318 |    76.0M tok | train~ 1.7098 | val 2.8460 (ppl 17.22) | 986s | shakespeare 4.1125 tinystories 1.5795
+  eval step   2440 |    80.0M tok | train~ 1.7103 | val 2.8334 (ppl 17.00) | 1037s | shakespeare 4.0984 tinystories 1.5684
+  eval step   2562 |    84.0M tok | train~ 1.6950 | val 2.8250 (ppl 16.86) | 1089s | shakespeare 4.0931 tinystories 1.5569
+  eval step   2684 |    87.9M tok | train~ 1.6748 | val 2.8122 (ppl 16.65) | 1140s | shakespeare 4.0801 tinystories 1.5443
+  eval step   2806 |    91.9M tok | train~ 1.6572 | val 2.8072 (ppl 16.56) | 1191s | shakespeare 4.0794 tinystories 1.5349
+  eval step   2928 |    95.9M tok | train~ 1.6512 | val 2.8002 (ppl 16.45) | 1243s | shakespeare 4.0742 tinystories 1.5262
+  eval step   3050 |    99.9M tok | train~ 1.6400 | val 2.7969 (ppl 16.39) | 1294s | shakespeare 4.0749 tinystories 1.5188
+  eval step   3172 |   103.9M tok | train~ 1.6520 | val 2.7910 (ppl 16.30) | 1346s | shakespeare 4.0695 tinystories 1.5126
+  eval step   3294 |   107.9M tok | train~ 1.6110 | val 2.7840 (ppl 16.18) | 1397s | shakespeare 4.0620 tinystories 1.5061
+  eval step   3416 |   111.9M tok | train~ 1.6296 | val 2.7827 (ppl 16.16) | 1448s | shakespeare 4.0634 tinystories 1.5021
+  eval step   3538 |   115.9M tok | train~ 1.6158 | val 2.7824 (ppl 16.16) | 1500s | shakespeare 4.0664 tinystories 1.4984
+  eval step   3660 |   119.9M tok | train~ 1.6087 | val 2.7800 (ppl 16.12) | 1551s | shakespeare 4.0657 tinystories 1.4943
+  eval step   3662 |   120.0M tok | train~ 1.6028 | val 2.7803 (ppl 16.12) | 1552s | shakespeare 4.0669 tinystories 1.4938
+[v5_combined] done: val bpc 0.5618 | test bpc 0.5700 | test ppl 4.917 | 1552s

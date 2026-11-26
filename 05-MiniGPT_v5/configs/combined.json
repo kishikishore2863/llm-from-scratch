@@ -1,0 +1,11 @@
+{
+  "_comment": "MiniGPT v5 on Tiny Shakespeare + TinyStories in ONE GPT-2-architecture model. Shared own BPE (8192). Shakespeare is ~0.5% of the text, so it is up-sampled to 5% of training windows (~20 passes over its 300k tokens, about where the char model peaked). Best checkpoint = lowest average of the two validation losses.",
+  "run": "v5_combined",
+  "corpus": "combined",
+  "tokenizer": "bpe8192",
+  "mix": "shakespeare=0.05,tinystories=0.95",
+  "n_layer": 8, "n_head": 8, "n_embd": 512, "block_size": 256, "dropout": 0.1,
+  "batch_size": 64, "grad_accum": 2, "max_tokens": 120000000, "lr": 6e-4, "warmup_frac": 0.03, "schedule": "cosine",
+  "weight_decay": 0.1, "eval_every_tokens": 4000000, "eval_batches": 20,
+  "early_stop_patience": 6, "final_eval_max_tokens": 2000000, "sample_tokens": 250
+}

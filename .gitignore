@@ -1,16 +1,11 @@
-<<<<<<< HEAD
-edu_fineweb10B
-=======
-.ipynb_checkpoints/
-__pycache__/
-.DS_Store
->>>>>>> f3bb427c4d91ae622c99d3c7dcc8042678a14f08
-
-
 # Python cache
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 .venv/
+
+# OS
+.DS_Store
 
 # Model checkpoints
 *.pt
@@ -27,3 +22,10 @@ edu_fineweb10B/
 
 # IDE
 .vscode/
+
+# MiniGPT v5 corpora / token files (rebuild with prepare_data.py + tokenizer.py)
+05-MiniGPT_v5/data/
+.pytest_cache/
+DOCS
+
+TASK.md

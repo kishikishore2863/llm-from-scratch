@@ -1,0 +1,67 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/kishi/actual_gpt/.venv, got /home/kishi/actual_gpt/05-MiniGPT_v5/../.venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/kishi/actual_gpt/.venv, got /home/kishi/actual_gpt/05-MiniGPT_v5/../.venv
+{"run": "v5_tinystories_large", "corpus": "tinystories", "tokenizer": "bpe4096", "model_type": "gpt", "n_layer": 8, "n_head": 8, "n_embd": 512, "block_size": 256, "dropout": 0.1, "bias": true, "attn_impl": "sdpa", "batch_size": 64, "grad_accum": 2, "max_tokens": 300000000, "lr": 0.0006, "min_lr_ratio": 0.1, "warmup_frac": 0.02, "schedule": "cosine", "weight_decay": 0.1, "beta2": 0.95, "grad_clip": 1.0, "eval_every_tokens": 5000000, "eval_batches": 25, "early_stop_patience": 5, "early_stop_min_delta": 0.001, "final_eval_max_tokens": 2000000, "sample_tokens": 250, "seed": 1, "dtype": "bf16", "compile": false, "log_every": 50}
+[v5_tinystories_large] gpt 8L/8H/512d ctx 256 | 27.45M params | tokenizer bpe4096 (vocab 4096) | 9155 steps x 32,768 tok | cuda
+  eval step      0 |     0.0M tok | train~ nan | val 8.4598 (ppl 4721.09) | 0s
+  eval step    152 |     5.0M tok | train~ 3.6663 | val 3.5463 (ppl 34.68) | 57s
+  eval step    304 |    10.0M tok | train~ 2.7755 | val 2.6541 (ppl 14.21) | 115s
+  eval step    456 |    14.9M tok | train~ 2.3746 | val 2.2737 (ppl 9.72) | 173s
+  eval step    608 |    19.9M tok | train~ 2.1698 | val 2.0732 (ppl 7.95) | 231s
+  eval step    760 |    24.9M tok | train~ 2.0267 | val 1.9516 (ppl 7.04) | 290s
+  eval step    912 |    29.9M tok | train~ 1.9494 | val 1.8687 (ppl 6.48) | 349s
+  eval step   1064 |    34.9M tok | train~ 1.8942 | val 1.8118 (ppl 6.12) | 407s
+  eval step   1216 |    39.8M tok | train~ 1.8229 | val 1.7630 (ppl 5.83) | 466s
+  eval step   1368 |    44.8M tok | train~ 1.7865 | val 1.7322 (ppl 5.65) | 525s
+  eval step   1520 |    49.8M tok | train~ 1.7585 | val 1.6981 (ppl 5.46) | 584s
+  eval step   1672 |    54.8M tok | train~ 1.7236 | val 1.6752 (ppl 5.34) | 643s
+  eval step   1824 |    59.8M tok | train~ 1.6959 | val 1.6528 (ppl 5.22) | 702s
+  eval step   1976 |    64.7M tok | train~ 1.6893 | val 1.6329 (ppl 5.12) | 761s
+  eval step   2128 |    69.7M tok | train~ 1.6566 | val 1.6148 (ppl 5.03) | 820s
+  eval step   2280 |    74.7M tok | train~ 1.6433 | val 1.5980 (ppl 4.94) | 879s
+  eval step   2432 |    79.7M tok | train~ 1.6234 | val 1.5803 (ppl 4.86) | 939s
+  eval step   2584 |    84.7M tok | train~ 1.5939 | val 1.5681 (ppl 4.80) | 1001s
+  eval step   2736 |    89.7M tok | train~ 1.5993 | val 1.5553 (ppl 4.74) | 1060s
+  eval step   2888 |    94.6M tok | train~ 1.5809 | val 1.5420 (ppl 4.67) | 1120s
+  eval step   3040 |    99.6M tok | train~ 1.5645 | val 1.5332 (ppl 4.63) | 1179s
+  eval step   3192 |   104.6M tok | train~ 1.5567 | val 1.5211 (ppl 4.58) | 1238s
+  eval step   3344 |   109.6M tok | train~ 1.5412 | val 1.5140 (ppl 4.54) | 1297s
+  eval step   3496 |   114.6M tok | train~ 1.5374 | val 1.5032 (ppl 4.50) | 1356s
+  eval step   3648 |   119.5M tok | train~ 1.5245 | val 1.4957 (ppl 4.46) | 1415s
+  eval step   3800 |   124.5M tok | train~ 1.5086 | val 1.4871 (ppl 4.42) | 1474s
+  eval step   3952 |   129.5M tok | train~ 1.4936 | val 1.4778 (ppl 4.38) | 1533s
+  eval step   4104 |   134.5M tok | train~ 1.4991 | val 1.4713 (ppl 4.36) | 1592s
+  eval step   4256 |   139.5M tok | train~ 1.4759 | val 1.4625 (ppl 4.32) | 1651s
+  eval step   4408 |   144.4M tok | train~ 1.4750 | val 1.4559 (ppl 4.29) | 1710s
+  eval step   4560 |   149.4M tok | train~ 1.4686 | val 1.4496 (ppl 4.26) | 1769s
+  eval step   4712 |   154.4M tok | train~ 1.4604 | val 1.4438 (ppl 4.24) | 1828s
+  eval step   4864 |   159.4M tok | train~ 1.4576 | val 1.4364 (ppl 4.21) | 1887s
+  eval step   5016 |   164.4M tok | train~ 1.4458 | val 1.4307 (ppl 4.18) | 1946s
+  eval step   5168 |   169.3M tok | train~ 1.4488 | val 1.4236 (ppl 4.15) | 2005s
+  eval step   5320 |   174.3M tok | train~ 1.4202 | val 1.4200 (ppl 4.14) | 2064s
+  eval step   5472 |   179.3M tok | train~ 1.4233 | val 1.4146 (ppl 4.11) | 2123s
+  eval step   5624 |   184.3M tok | train~ 1.4145 | val 1.4086 (ppl 4.09) | 2182s
+  eval step   5776 |   189.3M tok | train~ 1.4084 | val 1.4034 (ppl 4.07) | 2241s
+  eval step   5928 |   194.2M tok | train~ 1.4102 | val 1.3986 (ppl 4.05) | 2300s
+  eval step   6080 |   199.2M tok | train~ 1.4003 | val 1.3944 (ppl 4.03) | 2359s
+  eval step   6232 |   204.2M tok | train~ 1.3973 | val 1.3892 (ppl 4.01) | 2418s
+  eval step   6384 |   209.2M tok | train~ 1.3896 | val 1.3857 (ppl 4.00) | 2477s
+  eval step   6536 |   214.2M tok | train~ 1.3850 | val 1.3810 (ppl 3.98) | 2536s
+  eval step   6688 |   219.2M tok | train~ 1.3859 | val 1.3775 (ppl 3.97) | 2595s
+  eval step   6840 |   224.1M tok | train~ 1.3728 | val 1.3730 (ppl 3.95) | 2654s
+  eval step   6992 |   229.1M tok | train~ 1.3757 | val 1.3698 (ppl 3.93) | 2713s
+  eval step   7144 |   234.1M tok | train~ 1.3554 | val 1.3670 (ppl 3.92) | 2772s
+  eval step   7296 |   239.1M tok | train~ 1.3733 | val 1.3646 (ppl 3.91) | 2831s
+  eval step   7448 |   244.1M tok | train~ 1.3518 | val 1.3607 (ppl 3.90) | 2890s
+  eval step   7600 |   249.0M tok | train~ 1.3556 | val 1.3577 (ppl 3.89) | 2950s
+  eval step   7752 |   254.0M tok | train~ 1.3425 | val 1.3558 (ppl 3.88) | 3008s
+  eval step   7904 |   259.0M tok | train~ 1.3485 | val 1.3526 (ppl 3.87) | 3067s
+  eval step   8056 |   264.0M tok | train~ 1.3447 | val 1.3506 (ppl 3.86) | 3126s
+  eval step   8208 |   269.0M tok | train~ 1.3375 | val 1.3484 (ppl 3.85) | 3185s
+  eval step   8360 |   273.9M tok | train~ 1.3369 | val 1.3463 (ppl 3.84) | 3244s
+  eval step   8512 |   278.9M tok | train~ 1.3343 | val 1.3450 (ppl 3.84) | 3303s
+  eval step   8664 |   283.9M tok | train~ 1.3203 | val 1.3440 (ppl 3.83) | 3362s
+  eval step   8816 |   288.9M tok | train~ 1.3310 | val 1.3423 (ppl 3.83) | 3422s
+  eval step   8968 |   293.9M tok | train~ 1.3385 | val 1.3418 (ppl 3.83) | 3481s
+  eval step   9120 |   298.8M tok | train~ 1.3315 | val 1.3408 (ppl 3.82) | 3540s
+  eval step   9155 |   300.0M tok | train~ 1.3368 | val 1.3408 (ppl 3.82) | 3553s
+[v5_tinystories_large] done: val bpc 0.4884 | test bpc 0.4883 | test ppl 3.816 | 3553s

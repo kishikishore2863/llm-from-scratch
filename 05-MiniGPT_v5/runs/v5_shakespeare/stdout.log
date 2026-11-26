@@ -1,0 +1,28 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/kishi/actual_gpt/.venv, got /home/kishi/actual_gpt/05-MiniGPT_v5/../.venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/kishi/actual_gpt/.venv, got /home/kishi/actual_gpt/05-MiniGPT_v5/../.venv
+{"run": "v5_shakespeare", "corpus": "shakespeare", "tokenizer": "char", "model_type": "gpt", "n_layer": 6, "n_head": 6, "n_embd": 384, "block_size": 256, "dropout": 0.2, "bias": true, "attn_impl": "sdpa", "batch_size": 64, "grad_accum": 1, "max_tokens": 82000000, "lr": 0.001, "min_lr_ratio": 0.1, "warmup_frac": 0.04, "schedule": "cosine", "weight_decay": 0.1, "beta2": 0.95, "grad_clip": 1.0, "eval_every_tokens": 2000000, "eval_batches": 20, "early_stop_patience": 6, "early_stop_min_delta": 0.001, "final_eval_max_tokens": 2000000, "sample_tokens": 400, "seed": 1, "dtype": "bf16", "compile": false, "log_every": 50}
+[v5_shakespeare] gpt 6L/6H/384d ctx 256 | 10.77M params | tokenizer char (vocab 66) | 5004 steps x 16,384 tok | cuda
+  eval step      0 |     0.0M tok | train~ nan | val 4.1908 (ppl 66.08) | 0s
+  eval step    122 |     2.0M tok | train~ 2.4689 | val 2.4380 (ppl 11.45) | 10s
+  eval step    244 |     4.0M tok | train~ 2.2594 | val 2.1609 (ppl 8.68) | 21s
+  eval step    366 |     6.0M tok | train~ 1.8976 | val 1.8112 (ppl 6.12) | 31s
+  eval step    488 |     8.0M tok | train~ 1.6790 | val 1.5979 (ppl 4.94) | 41s
+  eval step    610 |    10.0M tok | train~ 1.5480 | val 1.4770 (ppl 4.38) | 51s
+  eval step    732 |    12.0M tok | train~ 1.4617 | val 1.4081 (ppl 4.09) | 61s
+  eval step    854 |    14.0M tok | train~ 1.4073 | val 1.3667 (ppl 3.92) | 72s
+  eval step    976 |    16.0M tok | train~ 1.3550 | val 1.3399 (ppl 3.82) | 82s
+  eval step   1098 |    18.0M tok | train~ 1.3189 | val 1.3178 (ppl 3.74) | 92s
+  eval step   1220 |    20.0M tok | train~ 1.2978 | val 1.2992 (ppl 3.67) | 103s
+  eval step   1342 |    22.0M tok | train~ 1.2620 | val 1.2864 (ppl 3.62) | 113s
+  eval step   1464 |    24.0M tok | train~ 1.2409 | val 1.2845 (ppl 3.61) | 124s
+  eval step   1586 |    26.0M tok | train~ 1.2161 | val 1.2768 (ppl 3.59) | 134s
+  eval step   1708 |    28.0M tok | train~ 1.1945 | val 1.2684 (ppl 3.56) | 145s
+  eval step   1830 |    30.0M tok | train~ 1.1792 | val 1.2632 (ppl 3.54) | 155s
+  eval step   1952 |    32.0M tok | train~ 1.1550 | val 1.2634 (ppl 3.54) | 166s
+  eval step   2074 |    34.0M tok | train~ 1.1431 | val 1.2641 (ppl 3.54) | 176s
+  eval step   2196 |    36.0M tok | train~ 1.1174 | val 1.2671 (ppl 3.55) | 186s
+  eval step   2318 |    38.0M tok | train~ 1.1119 | val 1.2670 (ppl 3.55) | 197s
+  eval step   2440 |    40.0M tok | train~ 1.0869 | val 1.2730 (ppl 3.57) | 207s
+  eval step   2562 |    42.0M tok | train~ 1.0728 | val 1.2796 (ppl 3.60) | 218s
+  early stop: no val improvement for 6 evals
+[v5_shakespeare] done: val bpc 1.8237 | test bpc 1.8437 | test ppl 3.589 | 218s
